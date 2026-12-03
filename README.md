@@ -132,6 +132,31 @@ Requirements on Debian/Ubuntu: `curl`, `unzip`, and `sudo`. Install the dependen
 Release ZIP: [macoraone-linux-x86_64.zip (one-v1.0.1)](https://github.com/MacoraOne/MacoraOne/releases/download/one-v1.0.1/macoraone-linux-x86_64.zip).
 
 
+## greenServeFE Installation
+
+Windows downloads are available for testing. Linux remains the primary production platform; Windows support is currently intended for testing and is not presented as production-ready.
+
+### Windows
+
+Choose the installer based on what you want to do:
+
+**greenServeFE Runtime (Executable)**
+
+[Download greenServeFE Windows Runtime v1.0.6](https://github.com/dominexmacedon-docs/greenServeFE-/releases/download/greenServeFE-Windows-v1.0.6/greenServeFE-Setup.exe)
+
+Installs the greenServeFE runtime so you can execute `.gsve` programs. The Windows runtime build includes its modules; separate module downloads are not required for a fresh installation.
+
+**GSVE Editor (Editor Only)**
+
+[Download GSVE Editor v1.0.1](https://github.com/dominexmacedon-docs/greenServeFE-/releases/download/greenServeFE-Windows-editor-v1.0.1/installer.exe)
+
+Installs the desktop editor for creating and editing `.gsve` source files. The editor is for code editing only and does not execute programs.
+
+### Linux
+
+For Linux installation, use the greenServeFE source and release instructions in the [greenServeFE repository](https://github.com/dominexmacedon-docs/greenServeFE-). Linux is the primary production platform.
+
+
 ### Create an application
 
 ```text
