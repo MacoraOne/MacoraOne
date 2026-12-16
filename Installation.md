@@ -21,7 +21,7 @@ sudo apt-get install -y curl unzip
 You can install MacoraOne with this one-line command. The installer downloads the Linux x86_64 release, extracts the executable, and installs it system-wide as `/usr/local/bin/one`.
 
 ```bash
-curl -fsSL https://github.com/MacoraOne/MacoraOne/releases/download/installer-v1.0.2/install.sh | tr -d '\r' | bash
+curl -fsSL https://github.com/MacoraOne/MacoraOne/releases/download/installer-v1.0.3/install.sh | tr -d '\r' | bash
 ```
 
 This installer requires `sudo` access. If you prefer to inspect and run the complete installation command yourself, use the manual method below.
@@ -33,7 +33,7 @@ Run this complete command in a terminal:
 ```bash
 set -eu
 
-URL="https://github.com/MacoraOne/MacoraOne/releases/download/one-v1.0.2/macoraone-linux-x86_64.zip"
+URL="https://github.com/MacoraOne/MacoraOne/releases/download/one-v1.0.3/macoraone-linux-x86_64.zip"
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
